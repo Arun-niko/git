@@ -1,1 +1,2 @@
-Iam studying git 
+Iam studying git
+Iam planning to do some changes 
